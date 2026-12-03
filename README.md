@@ -1,5 +1,16 @@
 # Material Progression
 
+**A NeoForge progression rework for Minecraft, starting from primitive materials.**
+
+Most modpacks hand you iron on day one. This rework rebuilds the early game around material scarcity, with a staged tech tree and JEI-visible recipes.
+
+## What you get
+
+- Staged progression from primitive materials upward
+- NeoForge 1.21 rewrite with data-driven recipes
+- Release-candidate build with a documented changelog
+
+---
 > **Local 0.2.0 release candidate:** the complete opening/geology vertical
 > slice and its synchronized installable JAR are ready for client inspection
 > and survival playtesting, but are **not ready for public release**. The
