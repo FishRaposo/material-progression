@@ -219,3 +219,6 @@ the repository does not make it a commitment.
 ## License
 
 [MIT](LICENSE)
+---
+
+Built by [Vinícius Raposo](https://fishraposo.github.io) — more work, and contact for fixed-price engagements.
